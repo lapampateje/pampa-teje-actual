@@ -139,7 +139,7 @@
       ? '<div class="pieza__img" style="aspect-ratio:' + p.fw + "/" + p.fh + '"><img src="' + esc(p.foto) + '" alt="' +
         esc(p.titulo + " de " + p.artesana) + '" loading="lazy" width="' + p.fw + '" height="' + p.fh + '"></div>'
       : '<div class="pieza__img pieza__img--vacia"><span>' + esc(p.titulo) + '</span></div>';
-    if (p.vendida) img = img.replace(/<\/div>$/, '<span class="sello-vendida">Vendida</span></div>');
+    if (MOSTRAR_VENDIDA && p.vendida) img = img.replace(/<\/div>$/, '<span class="sello-vendida">Vendida</span></div>');
     return '<a class="pieza" href="#p' + esc(p.id) + '">' + img +
       '<p class="pieza__titulo">' + esc(p.titulo) + "</p>" +
       '<p class="pieza__meta">' + esc(p.artesana) + " · " + esc(p.localidad) + "</p></a>";
@@ -152,7 +152,7 @@
       ? '<div class="pz__img" style="aspect-ratio:' + p.fw + "/" + p.fh + '"><img src="' + esc(p.foto) + '" alt="' + esc(p.titulo + " de " + p.artesana) +
         '" loading="lazy">' + (det ? '<img class="pz__det" src="' + esc(det.src) + '" alt="" loading="lazy">' : "") + "</div>"
       : '<div class="pz__img pz__img--vacia"><span>' + esc(p.titulo) + '</span></div>';
-    if (p.vendida) img = img.replace(/<\/div>$/, '<span class="sello-vendida">Vendida</span></div>');
+    if (MOSTRAR_VENDIDA && p.vendida) img = img.replace(/<\/div>$/, '<span class="sello-vendida">Vendida</span></div>');
     return '<a class="pz" href="#p' + esc(p.id) + '">' + img +
       '<span class="pz__info"><span class="pz__titulo">' + esc(p.titulo) + '</span><span class="pz__meta">' + esc(p.artesana) + " · " + esc(p.localidad) + "</span></span></a>";
   }
@@ -216,16 +216,28 @@
 
   /* Consulta por pieza (venta). Completar con el contacto oficial del Mercado Artesanal de La Pampa.
      whatsapp: solo números con código de país, ej. "549XXXXXXXXXX". Si ambos están vacíos, el botón lleva a Contacto. */
-  var CONSULTA = { activa: false, whatsapp: "", email: "" };
+  var CONSULTA = { activa: true, whatsapp: "5492954291050", email: "martesanal@lapampa.gob.ar" }; /* WhatsApp de Andrea Pombar y mail del Mercado Artesanal */
+  var MOSTRAR_VENDIDA = false; /* el estado de venta se maneja fuera del catálogo */
+  /* En celular el mail abre la app de correo; en computadora abre Gmail en el navegador */
+  var esCelular = window.matchMedia && window.matchMedia("(pointer: coarse)").matches;
   function consultaHTML(p) {
-    if (p.vendida) return '<p class="ficha__vendida">Pieza vendida</p>';
+    if (MOSTRAR_VENDIDA && p.vendida) return '<p class="ficha__vendida">Pieza vendida</p>';
     if (!CONSULTA.activa) return ""; /* botón desactivado hasta tener el contacto del Mercado Artesanal */
     var msg = "Hola, quiero consultar por la pieza «" + p.titulo + "» de " + p.artesana + (p.codigo ? " (código " + p.codigo + ")" : "") + ", del catálogo La Pampa Teje.";
     var href, ext = ' target="_blank" rel="noopener"';
+    var mail = CONSULTA.email ? "mailto:" + CONSULTA.email + "?subject=" + encodeURIComponent("Consulta por pieza: " + p.titulo + (p.codigo ? " (código " + p.codigo + ")" : "")) + "&body=" + encodeURIComponent(msg) : "";
     if (CONSULTA.whatsapp) href = "https://wa.me/" + CONSULTA.whatsapp + "?text=" + encodeURIComponent(msg);
-    else if (CONSULTA.email) { href = "mailto:" + CONSULTA.email + "?subject=" + encodeURIComponent("Consulta por pieza: " + p.titulo) + "&body=" + encodeURIComponent(msg); ext = ""; }
+    else if (mail) { href = mail; ext = ""; mail = ""; }
     else { href = "contacto.html#t-sedes"; ext = ""; }
-    return '<a class="ficha__consulta" href="' + esc(href) + '"' + ext + '>Consultar por esta pieza <span aria-hidden="true">→</span></a>';
+    if (!mail) return '<a class="ficha__consulta" href="' + esc(href) + '"' + ext + '>Consulta por esta pieza <span aria-hidden="true">→</span></a>';
+    return '<style>.consulta summary{list-style:none;cursor:pointer}.consulta summary::-webkit-details-marker{display:none}.consulta[open] summary .consulta__flecha{transform:rotate(90deg)}.consulta__flecha{display:inline-block;transition:transform .2s}.consulta__opciones{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 8px}.consulta__mail{flex-basis:100%;margin:4px 0 0;font-size:var(--small);color:var(--c-bordo)}.consulta__link{background:none;border:0;padding:0;font:inherit;color:var(--c-bordo);text-decoration:underline;cursor:pointer}.consulta__opciones .ficha__consulta{margin:0;background:transparent;color:var(--c-bordo)!important;box-shadow:inset 0 0 0 1.5px var(--c-bordo)}</style>' +
+      '<details class="consulta"><summary class="ficha__consulta">Consulta por esta pieza <span class="consulta__flecha" aria-hidden="true">→</span></summary>' +
+      '<div class="consulta__opciones">' +
+        '<a class="ficha__consulta" href="' + esc(href) + '"' + ext + '>Por WhatsApp</a>' +
+        '<a class="ficha__consulta" href="' + esc(esCelular ? mail : 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(CONSULTA.email) + '&su=' + encodeURIComponent("Consulta por pieza: " + p.titulo + (p.codigo ? " (código " + p.codigo + ")" : "")) + '&body=' + encodeURIComponent(msg)) + '" target="_blank" rel="noopener">Por mail</a>' +
+        '<p class="consulta__mail">' + esc(CONSULTA.email) + ' · ' +
+          '<button type="button" class="consulta__link" onclick="var b=this;navigator.clipboard&&navigator.clipboard.writeText(\'' + CONSULTA.email + '\').then(function(){b.textContent=\'Copiado\'})">Copiar dirección</button></p>' +
+      "</div></details>";
   }
 
   /* ---------- Ficha ---------- */
@@ -265,6 +277,8 @@
     var tomas = p.galeria || (p.foto ? [{ src: p.foto, w: p.fw, h: p.fh }] : []);
     var altBase = p.titulo + " de " + p.artesana;
     function toma(t, i) {
+      if (p.sinZoom) return '<div class="ficha__ampliar" style="cursor:default">' +
+        '<img src="' + esc(t.src) + '" alt="' + esc(altBase + (i ? " · detalle " + i : "")) + '" width="' + t.w + '" height="' + t.h + '"' + (i ? ' loading="lazy"' : "") + "></div>";
       return '<button type="button" class="ficha__ampliar" data-i="' + i + '" aria-label="Ampliar fotografía ' + (i + 1) + ' de ' + tomas.length + '">' +
         '<img src="' + esc(t.src) + '" alt="' + esc(altBase + (i ? " · detalle " + i : "")) + '" width="' + t.w + '" height="' + t.h + '"' + (i ? ' loading="lazy"' : "") + "></button>";
     }

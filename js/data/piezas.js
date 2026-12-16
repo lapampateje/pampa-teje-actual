@@ -21,15 +21,15 @@ window.PIEZAS = [
    136.0
   ],
   "destacado": null,
-  "foto": "assets/piezas/133605-n1.jpg",
+  "foto": "assets/piezas/133605-m.jpg",
   "verificar": [],
-  "fw": 1800,
-  "fh": 1193,
+  "fw": 1000,
+  "fh": 1500,
   "galeria": [
    {
-    "src": "assets/piezas/133605-n1.jpg",
-    "w": 1800,
-    "h": 1193
+    "src": "assets/piezas/133605-m.jpg",
+    "w": 1000,
+    "h": 1500
    },
    {
     "src": "assets/piezas/133605-n2.jpg",
@@ -58,11 +58,33 @@ window.PIEZAS = [
    130.0
   ],
   "destacado": null,
-  "foto": null,
+  "foto": "assets/piezas/133602-m.jpg",
   "verificar": [],
-  "fw": 1400,
-  "fh": 1054,
-  "nomenclador": 2
+  "fw": 1000,
+  "fh": 1500,
+  "nomenclador": 2,
+  "galeria": [
+   {
+    "src": "assets/piezas/133602-m.jpg",
+    "w": 1000,
+    "h": 1500
+   },
+   {
+    "src": "assets/piezas/133602-f2.jpg",
+    "w": 832,
+    "h": 1247
+   },
+   {
+    "src": "assets/piezas/133602-f3.jpg",
+    "w": 832,
+    "h": 1247
+   },
+   {
+    "src": "assets/piezas/133602-f4.jpg",
+    "w": 1000,
+    "h": 667
+   }
+  ]
  },
  {
   "id": "133611",
@@ -83,15 +105,15 @@ window.PIEZAS = [
    136.0
   ],
   "destacado": null,
-  "foto": "assets/piezas/133611-n1.jpg",
+  "foto": "assets/piezas/133611-m.jpg",
   "verificar": [],
-  "fw": 1280,
-  "fh": 822,
+  "fw": 1000,
+  "fh": 1500,
   "galeria": [
    {
-    "src": "assets/piezas/133611-n1.jpg",
-    "w": 1280,
-    "h": 822
+    "src": "assets/piezas/133611-m.jpg",
+    "w": 1000,
+    "h": 1500
    },
    {
     "src": "assets/piezas/133611-n2.jpg",
@@ -120,15 +142,15 @@ window.PIEZAS = [
    200.0
   ],
   "destacado": null,
-  "foto": "assets/piezas/fila6-1.jpg",
+  "foto": "assets/piezas/fila6-m.jpg",
   "verificar": [],
-  "fw": 842,
-  "fh": 1264,
+  "fw": 1000,
+  "fh": 1500,
   "galeria": [
    {
-    "src": "assets/piezas/fila6-1.jpg",
-    "w": 842,
-    "h": 1264
+    "src": "assets/piezas/fila6-m.jpg",
+    "w": 1000,
+    "h": 1500
    },
    {
     "src": "assets/piezas/fila6-2.jpg",
@@ -140,7 +162,6 @@ window.PIEZAS = [
  },
  {
   "id": "133721",
-  "provisoria": true,
   "codigo": "133721",
   "grupo": "Caminos",
   "titulo": "Camino",
@@ -158,15 +179,31 @@ window.PIEZAS = [
    210.0
   ],
   "destacado": null,
-  "foto": null,
+  "foto": "assets/piezas/133721-m.jpg",
   "verificar": [],
-  "fw": 1400,
-  "fh": 1054,
-  "nomenclador": 5
+  "fw": 1000,
+  "fh": 1500,
+  "nomenclador": 5,
+  "galeria": [
+   {
+    "src": "assets/piezas/133721-m.jpg",
+    "w": 1000,
+    "h": 1500
+   },
+   {
+    "src": "assets/piezas/133721-f2.jpg",
+    "w": 832,
+    "h": 1247
+   },
+   {
+    "src": "assets/piezas/133721-f3.jpg",
+    "w": 1000,
+    "h": 667
+   }
+  ]
  },
  {
   "id": "133751",
-  "provisoria": true,
   "codigo": "133751",
   "grupo": "Caminos",
   "titulo": "Camino",
@@ -184,11 +221,33 @@ window.PIEZAS = [
    193
   ],
   "destacado": null,
-  "foto": null,
+  "foto": "assets/piezas/133751-m.jpg",
   "verificar": [],
-  "fw": 1053,
-  "fh": 1400,
-  "nomenclador": 6
+  "fw": 1000,
+  "fh": 1500,
+  "nomenclador": 6,
+  "galeria": [
+   {
+    "src": "assets/piezas/133751-m.jpg",
+    "w": 1000,
+    "h": 1500
+   },
+   {
+    "src": "assets/piezas/133751-f2.jpg",
+    "w": 832,
+    "h": 1247
+   },
+   {
+    "src": "assets/piezas/133751-f3.jpg",
+    "w": 667,
+    "h": 1000
+   },
+   {
+    "src": "assets/piezas/133751-f4.jpg",
+    "w": 1000,
+    "h": 667
+   }
+  ]
  },
  {
   "id": "133740",
@@ -209,15 +268,15 @@ window.PIEZAS = [
    210.0
   ],
   "destacado": null,
-  "foto": "assets/piezas/133740-1.jpg",
+  "foto": "assets/piezas/133740-m.jpg",
   "verificar": [],
-  "fw": 1117,
-  "fh": 744,
+  "fw": 1000,
+  "fh": 1500,
   "galeria": [
    {
-    "src": "assets/piezas/133740-1.jpg",
-    "w": 1117,
-    "h": 744
+    "src": "assets/piezas/133740-m.jpg",
+    "w": 1000,
+    "h": 1500
    },
    {
     "src": "assets/piezas/133740-2.jpg",
@@ -229,7 +288,6 @@ window.PIEZAS = [
  },
  {
   "id": "133601",
-  "provisoria": true,
   "codigo": "133601",
   "grupo": "Caminos",
   "titulo": "Camino",
@@ -248,11 +306,18 @@ window.PIEZAS = [
   ],
   "destacado": null,
   "vendida": true,
-  "foto": null,
+  "foto": "assets/piezas/133601-m.jpg",
   "verificar": [],
-  "fw": 1400,
-  "fh": 1054,
-  "nomenclador": 8
+  "fw": 1000,
+  "fh": 1500,
+  "nomenclador": 8,
+  "galeria": [
+   {
+    "src": "assets/piezas/133601-m.jpg",
+    "w": 1000,
+    "h": 1500
+   }
+  ]
  },
  {
   "id": "133629",
@@ -273,15 +338,15 @@ window.PIEZAS = [
    190
   ],
   "destacado": null,
-  "foto": "assets/piezas/133629-1.jpg",
+  "foto": "assets/piezas/133629-m.jpg",
   "verificar": [],
-  "fw": 809,
-  "fh": 1600,
+  "fw": 1000,
+  "fh": 1500,
   "galeria": [
    {
-    "src": "assets/piezas/133629-1.jpg",
-    "w": 809,
-    "h": 1600
+    "src": "assets/piezas/133629-m.jpg",
+    "w": 1000,
+    "h": 1500
    },
    {
     "src": "assets/piezas/133629-2.jpg",
@@ -293,7 +358,6 @@ window.PIEZAS = [
  },
  {
   "id": "131313",
-  "provisoria": true,
   "codigo": "131313 y 131314",
   "grupo": "Fajas",
   "titulo": "Par de fajas",
@@ -311,11 +375,33 @@ window.PIEZAS = [
    223.0
   ],
   "destacado": null,
-  "foto": null,
+  "foto": "assets/piezas/131313-m.jpg",
   "verificar": [],
-  "fw": 350,
-  "fh": 489,
-  "nomenclador": 10
+  "fw": 1000,
+  "fh": 1500,
+  "nomenclador": 10,
+  "galeria": [
+   {
+    "src": "assets/piezas/131313-m.jpg",
+    "w": 1000,
+    "h": 1500
+   },
+   {
+    "src": "assets/piezas/131313-f2.jpg",
+    "w": 832,
+    "h": 1247
+   },
+   {
+    "src": "assets/piezas/131313-f3.jpg",
+    "w": 667,
+    "h": 1000
+   },
+   {
+    "src": "assets/piezas/131313-f4.jpg",
+    "w": 1000,
+    "h": 667
+   }
+  ]
  },
  {
   "id": "133724",
@@ -336,27 +422,36 @@ window.PIEZAS = [
    257.0
   ],
   "destacado": null,
-  "foto": "assets/piezas/133724-1.jpg",
+  "foto": "assets/piezas/133724-m.jpg",
   "verificar": [],
-  "fw": 798,
-  "fh": 1198,
+  "fw": 1000,
+  "fh": 1500,
   "galeria": [
    {
-    "src": "assets/piezas/133724-1.jpg",
-    "w": 798,
-    "h": 1198
+    "src": "assets/piezas/133724-m.jpg",
+    "w": 1000,
+    "h": 1500
    },
    {
-    "src": "assets/piezas/133724-2.jpg",
-    "w": 1600,
-    "h": 1067
+    "src": "assets/piezas/133724-f2.jpg",
+    "w": 832,
+    "h": 1247
+   },
+   {
+    "src": "assets/piezas/133724-f3.jpg",
+    "w": 667,
+    "h": 1000
+   },
+   {
+    "src": "assets/piezas/133724-f4.jpg",
+    "w": 1000,
+    "h": 667
    }
   ],
   "nomenclador": 11
  },
  {
   "id": "133747",
-  "provisoria": true,
   "codigo": "133747",
   "grupo": "Fajas",
   "titulo": "Faja",
@@ -374,15 +469,36 @@ window.PIEZAS = [
    257.0
   ],
   "destacado": null,
-  "foto": null,
+  "foto": "assets/piezas/133747-m.jpg",
   "verificar": [],
-  "fw": 1400,
-  "fh": 1054,
-  "nomenclador": 12
+  "fw": 1000,
+  "fh": 1500,
+  "nomenclador": 12,
+  "galeria": [
+   {
+    "src": "assets/piezas/133747-m.jpg",
+    "w": 1000,
+    "h": 1500
+   },
+   {
+    "src": "assets/piezas/133747-f2.jpg",
+    "w": 667,
+    "h": 1000
+   },
+   {
+    "src": "assets/piezas/133747-f3.jpg",
+    "w": 832,
+    "h": 1247
+   },
+   {
+    "src": "assets/piezas/133747-f4.jpg",
+    "w": 1000,
+    "h": 667
+   }
+  ]
  },
  {
   "id": "133748",
-  "provisoria": true,
   "codigo": "133748",
   "grupo": "Fajas",
   "titulo": "Faja",
@@ -400,15 +516,26 @@ window.PIEZAS = [
    270
   ],
   "destacado": null,
-  "foto": null,
+  "foto": "assets/piezas/133748-m.jpg",
   "verificar": [],
-  "fw": 1053,
-  "fh": 1400,
-  "nomenclador": 13
+  "fw": 1000,
+  "fh": 1500,
+  "nomenclador": 13,
+  "galeria": [
+   {
+    "src": "assets/piezas/133748-m.jpg",
+    "w": 1000,
+    "h": 1500
+   },
+   {
+    "src": "assets/piezas/133748-f2.jpg",
+    "w": 1024,
+    "h": 1536
+   }
+  ]
  },
  {
   "id": "133750",
-  "provisoria": true,
   "codigo": "133750",
   "grupo": "Fajas",
   "titulo": "Faja",
@@ -426,11 +553,33 @@ window.PIEZAS = [
    274.0
   ],
   "destacado": null,
-  "foto": null,
+  "foto": "assets/piezas/133750-m.jpg",
   "verificar": [],
-  "fw": 1400,
-  "fh": 1054,
-  "nomenclador": 14
+  "fw": 1000,
+  "fh": 1500,
+  "nomenclador": 14,
+  "galeria": [
+   {
+    "src": "assets/piezas/133750-m.jpg",
+    "w": 1000,
+    "h": 1500
+   },
+   {
+    "src": "assets/piezas/133750-f2.jpg",
+    "w": 832,
+    "h": 1247
+   },
+   {
+    "src": "assets/piezas/133750-f3.jpg",
+    "w": 1247,
+    "h": 832
+   },
+   {
+    "src": "assets/piezas/133750-f4.jpg",
+    "w": 1000,
+    "h": 667
+   }
+  ]
  },
  {
   "id": "133749",
@@ -451,15 +600,20 @@ window.PIEZAS = [
    280.0
   ],
   "destacado": null,
-  "foto": "assets/piezas/133749-1.jpg",
+  "foto": "assets/piezas/133749-m.jpg",
   "verificar": [],
-  "fw": 684,
-  "fh": 1027,
+  "fw": 1000,
+  "fh": 1500,
   "galeria": [
    {
-    "src": "assets/piezas/133749-1.jpg",
-    "w": 684,
-    "h": 1027
+    "src": "assets/piezas/133749-m.jpg",
+    "w": 1000,
+    "h": 1500
+   },
+   {
+    "src": "assets/piezas/133749-f2.jpg",
+    "w": 832,
+    "h": 1247
    },
    {
     "src": "assets/piezas/133749-2.jpg",
@@ -488,15 +642,15 @@ window.PIEZAS = [
    197.0
   ],
   "destacado": null,
-  "foto": "assets/piezas/129041-1.jpg",
+  "foto": "assets/piezas/129041-m.jpg",
   "verificar": [],
-  "fw": 1148,
-  "fh": 1600,
+  "fw": 1000,
+  "fh": 1500,
   "galeria": [
    {
-    "src": "assets/piezas/129041-1.jpg",
-    "w": 1148,
-    "h": 1600
+    "src": "assets/piezas/129041-m.jpg",
+    "w": 1000,
+    "h": 1500
    },
    {
     "src": "assets/piezas/129041-2.jpg",
@@ -530,15 +684,15 @@ window.PIEZAS = [
    220.0
   ],
   "destacado": null,
-  "foto": "assets/piezas/115643-1.jpg",
+  "foto": "assets/piezas/115643-m.jpg",
   "verificar": [],
-  "fw": 1005,
-  "fh": 1600,
+  "fw": 1000,
+  "fh": 1500,
   "galeria": [
    {
-    "src": "assets/piezas/115643-1.jpg",
-    "w": 1005,
-    "h": 1600
+    "src": "assets/piezas/115643-m.jpg",
+    "w": 1000,
+    "h": 1500
    },
    {
     "src": "assets/piezas/115643-2.jpg",
@@ -567,15 +721,15 @@ window.PIEZAS = [
    184.0
   ],
   "destacado": null,
-  "foto": "assets/piezas/133774-1.jpg",
+  "foto": "assets/piezas/133774-m.jpg",
   "verificar": [],
-  "fw": 804,
-  "fh": 1207,
+  "fw": 1000,
+  "fh": 1500,
   "galeria": [
    {
-    "src": "assets/piezas/133774-1.jpg",
-    "w": 804,
-    "h": 1207
+    "src": "assets/piezas/133774-m.jpg",
+    "w": 1000,
+    "h": 1500
    },
    {
     "src": "assets/piezas/133774-2.jpg",
@@ -587,7 +741,6 @@ window.PIEZAS = [
  },
  {
   "id": "133797",
-  "provisoria": true,
   "codigo": "133797",
   "grupo": "Matras",
   "titulo": "Matra",
@@ -605,15 +758,41 @@ window.PIEZAS = [
    212.0
   ],
   "destacado": null,
-  "foto": null,
+  "foto": "assets/piezas/133797-m.jpg",
   "verificar": [],
-  "fw": 1053,
-  "fh": 1400,
-  "nomenclador": 19
+  "fw": 1000,
+  "fh": 1500,
+  "nomenclador": 19,
+  "galeria": [
+   {
+    "src": "assets/piezas/133797-m.jpg",
+    "w": 1000,
+    "h": 1500
+   },
+   {
+    "src": "assets/piezas/133797-f2.jpg",
+    "w": 832,
+    "h": 1247
+   },
+   {
+    "src": "assets/piezas/133797-f3.jpg",
+    "w": 1247,
+    "h": 832
+   },
+   {
+    "src": "assets/piezas/133797-f4.jpg",
+    "w": 1000,
+    "h": 667
+   },
+   {
+    "src": "assets/piezas/133797-f5.jpg",
+    "w": 1000,
+    "h": 667
+   }
+  ]
  },
  {
   "id": "133739",
-  "provisoria": true,
   "codigo": "133739",
   "grupo": "Pares de alfombras",
   "titulo": "Par de alfombras",
@@ -631,15 +810,36 @@ window.PIEZAS = [
    84
   ],
   "destacado": null,
-  "foto": null,
+  "foto": "assets/piezas/133739-m.jpg",
   "verificar": [],
-  "fw": 1053,
-  "fh": 1400,
-  "nomenclador": 20
+  "fw": 1000,
+  "fh": 1500,
+  "nomenclador": 20,
+  "galeria": [
+   {
+    "src": "assets/piezas/133739-m.jpg",
+    "w": 1000,
+    "h": 1500
+   },
+   {
+    "src": "assets/piezas/133739-f2.jpg",
+    "w": 832,
+    "h": 1247
+   },
+   {
+    "src": "assets/piezas/133739-f3.jpg",
+    "w": 1000,
+    "h": 667
+   },
+   {
+    "src": "assets/piezas/133739-f4.jpg",
+    "w": 1000,
+    "h": 667
+   }
+  ]
  },
  {
   "id": "127088",
-  "provisoria": true,
   "codigo": "127088",
   "grupo": "Pares de alfombras",
   "titulo": "Par de alfombras",
@@ -657,11 +857,38 @@ window.PIEZAS = [
    82
   ],
   "destacado": null,
-  "foto": null,
+  "foto": "assets/piezas/127088-m.jpg",
   "verificar": [],
-  "fw": 348,
-  "fh": 286,
-  "nomenclador": 21
+  "fw": 1000,
+  "fh": 1500,
+  "nomenclador": 21,
+  "galeria": [
+   {
+    "src": "assets/piezas/127088-m.jpg",
+    "w": 1000,
+    "h": 1500
+   },
+   {
+    "src": "assets/piezas/127088-f2.jpg",
+    "w": 832,
+    "h": 1247
+   },
+   {
+    "src": "assets/piezas/127088-f3.jpg",
+    "w": 832,
+    "h": 1247
+   },
+   {
+    "src": "assets/piezas/127088-f4.jpg",
+    "w": 1000,
+    "h": 667
+   },
+   {
+    "src": "assets/piezas/127088-f5.jpg",
+    "w": 1000,
+    "h": 667
+   }
+  ]
  },
  {
   "id": "131712",
@@ -682,15 +909,15 @@ window.PIEZAS = [
    85
   ],
   "destacado": null,
-  "foto": "assets/piezas/131712-1.jpg",
+  "foto": "assets/piezas/131712-m.jpg",
   "verificar": [],
-  "fw": 747,
-  "fh": 1121,
+  "fw": 1000,
+  "fh": 1500,
   "galeria": [
    {
-    "src": "assets/piezas/131712-1.jpg",
-    "w": 747,
-    "h": 1121
+    "src": "assets/piezas/131712-m.jpg",
+    "w": 1000,
+    "h": 1500
    },
    {
     "src": "assets/piezas/131712-2.jpg",
@@ -720,12 +947,26 @@ window.PIEZAS = [
    103
   ],
   "destacado": null,
-  "foto": null,
-  "verificar": []
+  "foto": "assets/piezas/133761-m.jpg",
+  "verificar": [],
+  "fw": 1000,
+  "fh": 1500,
+  "galeria": [
+   {
+    "src": "assets/piezas/133761-m.jpg",
+    "w": 1000,
+    "h": 1500
+   },
+   {
+    "src": "assets/piezas/133761-f1.jpg",
+    "w": 1380,
+    "h": 1140
+   }
+  ],
+  "sinZoom": true
  },
  {
   "id": "131654",
-  "provisoria": true,
   "codigo": "131654",
   "grupo": "Pies de cama",
   "titulo": "Pie de cama",
@@ -743,15 +984,36 @@ window.PIEZAS = [
    175.0
   ],
   "destacado": null,
-  "foto": null,
+  "foto": "assets/piezas/131654-m.jpg",
   "verificar": [],
-  "fw": 349,
-  "fh": 480,
-  "nomenclador": 23
+  "fw": 1000,
+  "fh": 1500,
+  "nomenclador": 23,
+  "galeria": [
+   {
+    "src": "assets/piezas/131654-m.jpg",
+    "w": 1000,
+    "h": 1500
+   },
+   {
+    "src": "assets/piezas/131654-f2.jpg",
+    "w": 1247,
+    "h": 832
+   },
+   {
+    "src": "assets/piezas/131654-f3.jpg",
+    "w": 1000,
+    "h": 667
+   },
+   {
+    "src": "assets/piezas/131654-f4.jpg",
+    "w": 1000,
+    "h": 667
+   }
+  ]
  },
  {
   "id": "133759",
-  "provisoria": true,
   "codigo": "133759",
   "grupo": "Pies de cama",
   "titulo": "Pie de cama",
@@ -769,11 +1031,18 @@ window.PIEZAS = [
    175.0
   ],
   "destacado": null,
-  "foto": null,
+  "foto": "assets/piezas/133759-m.jpg",
   "verificar": [],
-  "fw": 1053,
-  "fh": 1400,
-  "nomenclador": 24
+  "fw": 1000,
+  "fh": 1500,
+  "nomenclador": 24,
+  "galeria": [
+   {
+    "src": "assets/piezas/133759-m.jpg",
+    "w": 1000,
+    "h": 1500
+   }
+  ]
  },
  {
   "id": "133391",
@@ -794,15 +1063,15 @@ window.PIEZAS = [
    188.0
   ],
   "destacado": null,
-  "foto": "assets/piezas/133391-1.jpg",
+  "foto": "assets/piezas/133391-m.jpg",
   "verificar": [],
-  "fw": 1023,
-  "fh": 1600,
+  "fw": 1000,
+  "fh": 1500,
   "galeria": [
    {
-    "src": "assets/piezas/133391-1.jpg",
-    "w": 1023,
-    "h": 1600
+    "src": "assets/piezas/133391-m.jpg",
+    "w": 1000,
+    "h": 1500
    },
    {
     "src": "assets/piezas/133391-2.jpg",
@@ -841,15 +1110,15 @@ window.PIEZAS = [
    180
   ],
   "destacado": "Más de 260 amarras",
-  "foto": "assets/piezas/131084-1.jpg",
+  "foto": "assets/piezas/131084-m.jpg",
   "verificar": [],
-  "fw": 1047,
-  "fh": 1600,
+  "fw": 1000,
+  "fh": 1500,
   "galeria": [
    {
-    "src": "assets/piezas/131084-1.jpg",
-    "w": 1047,
-    "h": 1600
+    "src": "assets/piezas/131084-m.jpg",
+    "w": 1000,
+    "h": 1500
    },
    {
     "src": "assets/piezas/131084-2.jpg",
@@ -903,15 +1172,15 @@ window.PIEZAS = [
    181.0
   ],
   "destacado": null,
-  "foto": "assets/piezas/131315-1.jpg",
+  "foto": "assets/piezas/131315-m.jpg",
   "verificar": [],
-  "fw": 1066,
-  "fh": 1600,
+  "fw": 1000,
+  "fh": 1500,
   "galeria": [
    {
-    "src": "assets/piezas/131315-1.jpg",
-    "w": 1066,
-    "h": 1600
+    "src": "assets/piezas/131315-m.jpg",
+    "w": 1000,
+    "h": 1500
    },
    {
     "src": "assets/piezas/131315-2.jpg",
@@ -955,15 +1224,15 @@ window.PIEZAS = [
    200.0
   ],
   "destacado": "Más de 550 amarras",
-  "foto": "assets/piezas/132335-1.jpg",
+  "foto": "assets/piezas/132335-m.jpg",
   "verificar": [],
-  "fw": 766,
-  "fh": 1150,
+  "fw": 1000,
+  "fh": 1500,
   "galeria": [
    {
-    "src": "assets/piezas/132335-1.jpg",
-    "w": 766,
-    "h": 1150
+    "src": "assets/piezas/132335-m.jpg",
+    "w": 1000,
+    "h": 1500
    },
    {
     "src": "assets/piezas/132335-2.jpg",
@@ -1007,15 +1276,15 @@ window.PIEZAS = [
    196.0
   ],
   "destacado": null,
-  "foto": "assets/piezas/132808-1.jpg",
+  "foto": "assets/piezas/132808-m.jpg",
   "verificar": [],
-  "fw": 1052,
-  "fh": 1600,
+  "fw": 1000,
+  "fh": 1500,
   "galeria": [
    {
-    "src": "assets/piezas/132808-1.jpg",
-    "w": 1052,
-    "h": 1600
+    "src": "assets/piezas/132808-m.jpg",
+    "w": 1000,
+    "h": 1500
    },
    {
     "src": "assets/piezas/132808-2.jpg",
@@ -1055,15 +1324,15 @@ window.PIEZAS = [
   ],
   "destacado": null,
   "vendida": true,
-  "foto": "assets/piezas/132328-1.jpg",
+  "foto": "assets/piezas/132328-m.jpg",
   "verificar": [],
-  "fw": 829,
-  "fh": 1244,
+  "fw": 1000,
+  "fh": 1500,
   "galeria": [
    {
-    "src": "assets/piezas/132328-1.jpg",
-    "w": 829,
-    "h": 1244
+    "src": "assets/piezas/132328-m.jpg",
+    "w": 1000,
+    "h": 1500
    },
    {
     "src": "assets/piezas/132328-2.jpg",
@@ -1112,15 +1381,15 @@ window.PIEZAS = [
    205.0
   ],
   "destacado": null,
-  "foto": "assets/piezas/132854-1.jpg",
+  "foto": "assets/piezas/132854-m.jpg",
   "verificar": [],
-  "fw": 996,
-  "fh": 1600,
+  "fw": 1000,
+  "fh": 1500,
   "galeria": [
    {
-    "src": "assets/piezas/132854-1.jpg",
-    "w": 996,
-    "h": 1600
+    "src": "assets/piezas/132854-m.jpg",
+    "w": 1000,
+    "h": 1500
    },
    {
     "src": "assets/piezas/132854-2.jpg",
@@ -1159,15 +1428,15 @@ window.PIEZAS = [
    180.0
   ],
   "destacado": null,
-  "foto": "assets/piezas/132862-1.jpg",
+  "foto": "assets/piezas/132862-m.jpg",
   "verificar": [],
-  "fw": 1034,
-  "fh": 1600,
+  "fw": 1000,
+  "fh": 1500,
   "galeria": [
    {
-    "src": "assets/piezas/132862-1.jpg",
-    "w": 1034,
-    "h": 1600
+    "src": "assets/piezas/132862-m.jpg",
+    "w": 1000,
+    "h": 1500
    },
    {
     "src": "assets/piezas/132862-2.jpg",
@@ -1184,7 +1453,6 @@ window.PIEZAS = [
  },
  {
   "id": "132968",
-  "provisoria": true,
   "codigo": "132968",
   "grupo": "Ruana",
   "titulo": "Ruana",
@@ -1202,11 +1470,18 @@ window.PIEZAS = [
    195.0
   ],
   "destacado": null,
-  "foto": null,
+  "foto": "assets/piezas/132968-m.jpg",
   "verificar": [],
-  "fw": 357,
-  "fh": 487,
-  "nomenclador": 33
+  "fw": 1000,
+  "fh": 1500,
+  "nomenclador": 33,
+  "galeria": [
+   {
+    "src": "assets/piezas/132968-m.jpg",
+    "w": 1000,
+    "h": 1500
+   }
+  ]
  },
  {
   "id": "131310",
@@ -1227,15 +1502,15 @@ window.PIEZAS = [
    176.0
   ],
   "destacado": "Más de 270 amarras",
-  "foto": "assets/piezas/131310-1.jpg",
+  "foto": "assets/piezas/131310-m.jpg",
   "verificar": [],
-  "fw": 1010,
-  "fh": 1600,
+  "fw": 1000,
+  "fh": 1500,
   "galeria": [
    {
-    "src": "assets/piezas/131310-1.jpg",
-    "w": 1010,
-    "h": 1600
+    "src": "assets/piezas/131310-m.jpg",
+    "w": 1000,
+    "h": 1500
    },
    {
     "src": "assets/piezas/131310-2.jpg",
