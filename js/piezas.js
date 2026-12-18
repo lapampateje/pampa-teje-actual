@@ -124,7 +124,15 @@
     });
     html += "</div>";
     /* Filtros desplegables quitados a pedido; queda el botón para limpiar si se llega filtrado desde una ficha */
-    if (hayFiltros()) html += '<div class="filtros__mas"><button type="button" class="filtros__limpiar" data-limpiar>Quitar filtros</button></div>';
+    if (hayFiltros()) {
+      /* Muestra qué filtro se aplicó al llegar desde una ficha ("Ver piezas con…") */
+      var activos = FILTROS.slice(1).filter(function (f) { return estado[f.clave]; }).map(function (f) {
+        return '<button type="button" class="chip is-activo" data-quitar="' + f.clave + '" aria-label="Quitar filtro ' + esc(f.nombre) + '">' + esc(f.nombre) + ": " + esc(estado[f.clave]) + ' <span aria-hidden="true">×</span></button>';
+      });
+      html += '<div class="filtros__mas" style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px">' +
+        (activos.length ? '<span style="font-size:var(--small)">Piezas con:</span>' + activos.join("") : "") +
+        '<button type="button" class="filtros__limpiar" data-limpiar>Quitar filtros</button></div>';
+    }
     cont.innerHTML = html;
   }
 
@@ -156,7 +164,19 @@
     return '<a class="pz" href="#p' + esc(p.id) + '">' + img +
       '<span class="pz__info"><span class="pz__titulo">' + esc(p.titulo) + '</span><span class="pz__meta">' + esc(p.artesana) + " · " + esc(p.localidad) + "</span></span></a>";
   }
+  /* Flechas de fila: solo se muestran si la fila tiene más piezas de las que entran */
+  function flechas() {
+    document.querySelectorAll(".fila").forEach(function (f) {
+      var pista = f.querySelector(".fila__pista");
+      var sobra = pista && pista.scrollWidth > pista.clientWidth + 4;
+      f.querySelectorAll(".fila__flecha").forEach(function (b) { b.style.display = sobra ? "" : "none"; });
+    });
+  }
+  window.addEventListener("resize", flechas);
+  window.addEventListener("load", flechas);
   function revelar() {
+    flechas();
+    setTimeout(flechas, 300);
     var filas = document.querySelectorAll(".fila");
     if (!("IntersectionObserver" in window)) { filas.forEach(function (f) { f.classList.add("is-visible"); }); return; }
     var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("is-visible"); io.unobserve(e.target); } }); }, { threshold: .12 });
@@ -374,6 +394,10 @@
     estado[clave] = valor;
     scrollCatalogo = 0;
     if (location.hash === "#catalogo") ruta(); else location.hash = "catalogo";
+    /* Lleva la vista a los filtros para que se vea qué se está mostrando */
+    setTimeout(function () {
+      var f = $("#filtros"); if (f) window.scrollTo(0, f.getBoundingClientRect().top + window.scrollY - 120);
+    }, 80);
   }
 
   /* ---------- Eventos ---------- */

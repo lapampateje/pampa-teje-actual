@@ -1,18 +1,11 @@
-<!doctype html>
-<html lang="es">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>La Pampa Teje</title>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>La Pampa Teje</title>
   <meta name="description" content="Tejido artesanal tradicional en telar de La Pampa, patrimonio vivo de la provincia.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Source+Sans+3:ital,wght@0,300;0,400;0,600;0,700;1,300&display=swap">
   <link rel="stylesheet" href="css/styles.css">
-</head>
-<body class="inicio">
-
-  <!-- ===== Menú ===== -->
+<!-- ===== Menú ===== -->
   <nav class="menu" aria-label="Principal">
     <ul class="menu__lista">
       <!-- Las demás páginas se enlazan cuando estén aprobadas -->
@@ -189,7 +182,7 @@
         cita.classList.add("por-escribir");
         var ioC = new IntersectionObserver(function (es) {
           if (es[0].isIntersecting) { cita.classList.add("escribiendo"); ioC.disconnect(); }
-        }, { threshold: 0.45 });
+        }, { threshold: 0.6, rootMargin: "0px 0px -25% 0px" });
         ioC.observe(cita);
       }
 
@@ -214,7 +207,7 @@
           ioN.disconnect(); cifras.classList.add("is-visible");
           if (quieto) return;
           cifras.querySelectorAll("[data-contar]").forEach(function (dt, k) {
-            var fin = +dt.dataset.contar, ini = +(dt.dataset.desde || 0), t0 = null, dur = 1600;
+            var fin = +dt.dataset.contar, ini = +(dt.dataset.desde || 0), t0 = null, dur = 2600;
             dt.textContent = ini;
             setTimeout(function () {
               requestAnimationFrame(function paso(t) {
@@ -222,9 +215,9 @@
                 dt.textContent = Math.round(ini + (fin - ini) * e);
                 if (x < 1) requestAnimationFrame(paso);
               });
-            }, 250 + k * 250);
+            }, 450 + k * 350);
           });
-        }, { threshold: 0.4 });
+        }, { threshold: 0.6, rootMargin: "0px 0px -25% 0px" });
         ioN.observe(cifras);
       }
       var c = document.getElementById("cifra-artesanos");
@@ -249,5 +242,6 @@
       });
     })();
   </script>
-</body>
-</html>
+<script>document.body.classList.add("inicio")</script>
+
+</body></html>

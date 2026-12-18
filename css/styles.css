@@ -2402,3 +2402,165 @@ body.inicio.proceso-pag .proc-tecnica > .titulo { width: min(var(--ancho), calc(
 .creditos__gob { margin: 6px 0 14px; font-size: var(--t3); font-weight: 700; color: var(--c-bordo); line-height: 1.25; }
 .creditos__gob span { display: block; font-size: var(--small); font-weight: 400; opacity: .7; margin-bottom: 2px; }
 .tej__foto-vacia { display: flex; align-items: flex-end; aspect-ratio: 4 / 5; padding: 16px; border: 1px solid var(--c-linea); color: var(--c-gris-suave); font-size: var(--small); text-decoration: none; }
+
+/* Lectura: textos de cuerpo y chicos un punto más grandes (pedido dic. 2026) */
+:root { --body: clamp(17px, 1.3vw, 18.5px); --small: 15.5px; }
+body.inicio .sede .sede__nota { max-width: 46ch; }
+/* Instituciones: las tres en una fila en pantallas grandes */
+@media (min-width: 1000px) {
+  body.inicio #instituciones .sedes { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(32px, 3.2vw, 56px); }
+}
+
+/* ===== Escala tipográfica unificada (dic. 2026): todo el texto usa solo estos tamaños =====
+   --over etiquetas · --small notas y botones · --body texto · --t3 subtítulos · --t2 títulos de bloque · --t1 títulos de página */
+body.inicio .carrusel__foto span, body.inicio .pista-t, body.inicio .mu-video2__txt small { font-size: var(--over) !important; }
+body.inicio .chip, body.inicio .fila__ver, body.inicio .zoom__cerrar, body.inicio .mu-claves li, body.inicio .filtros__total,
+body.inicio .ficha__pasos a, body.inicio .ficha__localidad button, body.inicio .tej-indice a, body.inicio #tej-indice a,
+body.inicio .pie p, body.inicio .pie a { font-size: var(--small) !important; }
+body.inicio .pie .pie__marca { font-size: var(--body) !important; }
+body.inicio .mu-fecha, body.inicio .oficio__fin a, body.inicio .flotante, body.inicio .etapas__t { font-size: var(--body) !important; }
+body.inicio .ficha__autora, body.inicio .ficha__autora a, body.inicio .ficha__destacado, body.inicio .ficha__relacionadas h2,
+body.inicio .linea__tit { font-size: var(--t3) !important; }
+body.inicio .oficio__dato { font-size: var(--t1) !important; }
+
+/* Separadores: menos líneas y más suaves (dic. 2026). Los datos se ordenan con espacio, no con rayas */
+body.inicio { --c-linea: color-mix(in srgb, var(--c-bordo) 11%, var(--c-crudo)); }
+body.inicio .ficha__datos, body.inicio .creditos { border-top: 0 !important; }
+body.inicio .ficha__datos > div, body.inicio .creditos > div { border-bottom: 0 !important; padding-block: 8px !important; }
+body.inicio .sede { border-top: 0 !important; padding-top: 0 !important; }
+
+/* Datos con la etiqueta arriba (opción D, pensada para celular) */
+body.inicio .ficha__datos > div, body.inicio .creditos > div { display: block !important; padding-block: 9px !important; }
+body.inicio .ficha__datos dt, body.inicio .creditos dt {
+  font-size: var(--over) !important; line-height: 1.3 !important; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
+  color: var(--c-gris-suave); margin: 0 0 3px;
+}
+body.inicio .ficha__datos dd, body.inicio .creditos dd { font-size: var(--body) !important; line-height: 1.5 !important; }
+@media (min-width: 900px) {
+  body.inicio .creditos:not(.contacto__datos) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(32px, 4vw, 64px); }
+}
+
+/* ===== Contacto: un solo sistema gráfico (dic. 2026) =====
+   1 Título de sección · 2 Subtítulo de grupo · 3 Etiqueta (mayúsculas chicas) · 4 Dato · 5 Nota */
+body.contacto-pag .contacto__bloque h2 { line-height: 1.2 !important; }
+/* 2 Subtítulo de grupo */
+body.contacto-pag .sede__nombre, body.contacto-pag .creditos__grupo h3 {
+  font-size: var(--t3) !important; line-height: 1.3 !important; font-weight: 600 !important; text-transform: none !important; letter-spacing: 0 !important; color: var(--c-bordo); margin: 0 0 10px !important;
+}
+/* 3 Etiqueta: igual en todo Contacto */
+body.contacto-pag .creditos dt, body.contacto-pag .creditos__grupo li span, body.contacto-pag .creditos__gob span,
+body.contacto-pag .creditos__sub, body.contacto-pag .sede__fecha {
+  display: block; font-size: var(--over) !important; line-height: 1.35 !important; font-weight: 700 !important;
+  letter-spacing: .1em !important; text-transform: uppercase !important; color: var(--c-gris-suave) !important; opacity: 1 !important; margin: 0 0 3px !important;
+}
+body.contacto-pag .creditos__sub { margin: 0 0 14px !important; }
+/* 4 Dato */
+body.contacto-pag .creditos dd, body.contacto-pag .creditos__grupo li, body.contacto-pag .creditos__gob {
+  font-size: var(--body) !important; line-height: 1.5 !important; font-weight: 400 !important; color: var(--c-bordo);
+}
+body.contacto-pag .creditos__gob { margin: 0 0 14px !important; }
+body.contacto-pag .creditos__grupo ul { gap: 18px !important; margin-top: 0 !important; }
+/* 5 Nota */
+body.contacto-pag .sede__nota { font-size: var(--small) !important; line-height: 1.5 !important; color: var(--c-gris-suave); margin-top: 10px !important; }
+body.contacto-pag .sede { gap: 0 !important; }
+body.contacto-pag .sede p.sede__fecha {
+  font-size: var(--over) !important; line-height: 1.35 !important; font-weight: 700 !important;
+  letter-spacing: .1em !important; text-transform: uppercase !important; color: var(--c-gris-suave) !important; margin: 0 0 3px !important;
+}
+body.contacto-pag .sede p.sede__nota { font-size: var(--small) !important; line-height: 1.5 !important; margin-top: 10px !important; }
+body.contacto-pag p.creditos__sub {
+  font-size: var(--small) !important; line-height: 1.5 !important; font-weight: 400 !important; letter-spacing: 0 !important;
+  text-transform: none !important; color: var(--c-gris-suave) !important; margin: 0 0 16px !important;
+}
+body.contacto-pag .creditos__grupo h3 + .creditos__sub { margin-top: -6px !important; }
+/* Etiquetas en mayúsculas: un poco más grandes para que se lean bien en celular */
+:root { --over: clamp(13.5px, 1vw, 14px); }
+/* Línea del tiempo en celular: cada tarjeta tan alta como su texto (sin espacio vacío) */
+@media (max-width: 860px) { body.inicio .linea { align-items: flex-start; } }
+
+/* Animaciones del Inicio más pausadas para que se noten en el celular */
+.ini-cita__frase.por-escribir .let { transition: opacity .55s ease, transform .8s var(--ease), filter .6s ease !important; transition-delay: calc(var(--i) * 45ms) !important; }
+.inicio .ini-cita__pie { transition-delay: 4.6s !important; }
+
+/* Menú del celular: tamaño de menú, no de título; mismo peso para todas las opciones */
+body.inicio .panel__lista { gap: 4px !important; }
+body.inicio .panel__link {
+  display: block; font-size: var(--t2) !important; line-height: 1.25 !important; font-weight: 600 !important;
+  letter-spacing: 0 !important; padding: 8px 0; color: color-mix(in srgb, var(--c-bordo) 70%, var(--c-crudo)) !important;
+}
+body.inicio .panel__link[aria-current="page"] { color: var(--c-bordo) !important; font-weight: 700 !important; }
+body.inicio .panel__link[aria-current="page"]::before { width: .28em !important; height: .28em !important; vertical-align: .2em !important; }
+
+/* Fotos de piezas en Tejedoras: se ven completas, sin recortar (fondo blanco igual al de la foto) */
+body.inicio .tej__foto img, body.inicio .tej__piezas img { object-fit: contain !important; background: #fff !important; }
+body.inicio .tej__foto img { aspect-ratio: 4 / 5 !important; }
+@media (max-width: 860px) { body.inicio .tej__foto img { aspect-ratio: 4 / 5 !important; max-height: 72vh; } }
+
+/* Índice de tejedoras: lista de nombres limpia, sin óvalos */
+body.inicio .tej-indice ul {
+  display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 24px !important;
+  border-top: 1px solid var(--c-linea); padding-top: 12px !important;
+}
+@media (min-width: 700px) { body.inicio .tej-indice ul { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { body.inicio .tej-indice ul { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+body.inicio .tej-indice a, body.inicio #tej-indice a {
+  display: block; border: 0 !important; border-radius: 0 !important; background: none !important; padding: 7px 0 !important;
+  font-size: var(--small) !important; font-weight: 400 !important; line-height: 1.35 !important; color: var(--c-bordo) !important; text-decoration: none;
+}
+body.inicio .tej-indice a:hover, body.inicio .tej-indice a:focus-visible { background: none !important; color: var(--c-bordo) !important; text-decoration: underline; text-underline-offset: 3px; }
+
+/* Índice de tejedoras: óvalos suaves (relleno arena, sin borde) */
+body.inicio .tej-indice ul {
+  display: flex !important; flex-wrap: wrap; gap: 8px !important; border-top: 0 !important; padding-top: 0 !important;
+}
+body.inicio .tej-indice a, body.inicio #tej-indice a {
+  display: inline-block; border: 0 !important; border-radius: 999px !important; background: var(--c-arena, #E5D9C8) !important;
+  padding: 8px 16px !important; font-size: var(--small) !important; font-weight: 500 !important; line-height: 1.3 !important;
+  color: var(--c-bordo) !important; text-decoration: none !important; transition: background-color .25s ease, color .25s ease;
+}
+body.inicio .tej-indice a:hover, body.inicio .tej-indice a:focus-visible { background: var(--c-bordo) !important; color: var(--c-crudo) !important; text-decoration: none !important; }
+
+/* Espacios entre secciones: más parejos y sin huecos grandes (celular y computadora) */
+body.inicio .capa { padding-bottom: clamp(40px, 4.5vw, 72px) !important; }
+body.inicio main > section:not(.capa), body.inicio main > nav, body.inicio main > div { margin-top: clamp(32px, 4vw, 64px) !important; margin-bottom: 0 !important; }
+body.inicio main > nav.ini { padding-bottom: clamp(32px, 4vw, 56px) !important; }
+body.inicio .oficio { padding-bottom: clamp(32px, 4vw, 56px) !important; }
+body.inicio main > nav.ini { margin-top: 0 !important; }
+/* Tiempo y oficio: sin líneas entre los datos, separados por espacio */
+body.inicio .oficio__item { border-top: 0 !important; padding-top: 0 !important; }
+body.inicio .oficio__lista, body.inicio .oficio ul, body.inicio .oficio > div { row-gap: clamp(36px, 5vw, 56px) !important; }
+body.inicio .oficio__grid { row-gap: clamp(36px, 5vw, 56px) !important; }
+/* Tiempo y oficio: dato y subtítulo en proporción con el texto */
+body.inicio .oficio__dato { font-size: var(--t2) !important; line-height: 1.1 !important; margin: 0 !important; }
+body.inicio .oficio__tit { font-size: var(--body) !important; line-height: 1.4 !important; font-weight: 600 !important; margin: 2px 0 6px !important; }
+body.inicio .oficio__tit { font-weight: 400 !important; color: var(--c-gris-suave) !important; margin: 4px 0 10px !important; }
+
+/* Proceso: barra de pasos en segmentos parejos (mismo grosor, con aire entre cada uno) */
+.proc .etapas button, .proc .etapas button[aria-current="step"], .proc .etapas button.hecho, .proc .etapas button:hover {
+  border-top: 0 !important; padding-top: 0 !important; position: relative;
+}
+.proc .etapas button::before {
+  content: ""; display: block; width: calc(100% - 6px); height: 4px; border-radius: 99px; margin-bottom: 12px;
+  background: rgba(93, 19, 40, .14); transition: background-color .4s ease;
+}
+.proc .etapas button.hecho::before { background: color-mix(in srgb, var(--c-bordo) 55%, transparent); }
+.proc .etapas button[aria-current="step"]::before { background: var(--c-bordo); }
+.proc .etapas button:hover::before { background: color-mix(in srgb, var(--c-bordo) 40%, transparent); }
+.proc .etapas button[aria-current="step"]:hover::before { background: var(--c-bordo); }
+/* Enlace "Ver las piezas…": sin subrayado; la flecha ya indica que es un enlace */
+body.inicio .oficio__fin a { border-bottom: 0 !important; padding-bottom: 0 !important; }
+body.inicio .oficio__fin a:hover { opacity: .75; }
+
+/* Claves conceptuales: texto con separadores, sin forma de botón (no se tocan) */
+body.inicio .mu-claves { display: block !important; }
+body.inicio .mu-claves li {
+  display: inline; padding: 0 !important; border-radius: 0 !important; background: none !important;
+  font-size: var(--body) !important; font-weight: 600 !important; line-height: 1.7 !important;
+}
+body.inicio .cur-claves li { color: var(--c-crudo) !important; }
+body.inicio .mu-claves li + li::before { content: "·"; margin: 0 .55em; opacity: .6; font-weight: 400; }
+/* Claves conceptuales: lista tranquila con rótulo */
+body.inicio .mu-claves { margin-top: clamp(28px,4vw,40px) !important; }
+body.inicio .mu-claves::before { content:"Claves conceptuales"; display:block; font-size:var(--over); font-weight:700; letter-spacing:.1em; text-transform:uppercase; opacity:.65; margin-bottom:10px; }
+body.inicio .mu-claves li { display:block !important; font-weight:400 !important; line-height:1.55 !important; padding:2px 0 !important; opacity:.9; }
+body.inicio .mu-claves li + li::before { content:none !important; }
