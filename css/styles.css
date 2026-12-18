@@ -2692,3 +2692,12 @@ html body.inicio:not(#z) .planta { height: 100% !important; justify-content: fle
 html body.inicio:not(#z) .planta > img { width: 100% !important; aspect-ratio: 1 / 1 !important; object-fit: contain !important; flex: none !important; }
 /* Bloque claro sobre fondo claro: sin relleno abajo cuando le sigue contenido común */
 html body.inicio:not(#z) main > .capa--crudo:not(:last-child):not(:has(+ .capa)) { padding-bottom: 0 !important; }
+/* Final de cada página: misma distancia hasta "Siguiente" en todas */
+html body.inicio:not(#z) main { padding-bottom: 0 !important; margin-bottom: 0 !important; }
+html body.inicio:not(#z) main > :last-child:not(.capa), html body.inicio:not(#z).piezas-pag main > .catalogo, html body.inicio:not(#z) .contacto > .contacto__texto { padding-bottom: var(--esp-sec) !important; margin-bottom: 0 !important; }
+html body.inicio:not(#z).piezas-pag main > .ficha { padding-bottom: 0 !important; }
+html body.inicio:not(#z) .contacto__texto > :last-child, html body.inicio:not(#z) .contacto__bloque:last-child > :last-child { margin-bottom: 0 !important; padding-bottom: 0 !important; }
+/* Última página (sin "Siguiente"): lugar para la curva del pie */
+html body.inicio:not(.con-siguiente):not(#z) .contacto > .contacto__texto { padding-bottom: calc(var(--esp-sec) + var(--capa)) !important; }
+/* Créditos y Contacto: títulos un poco más chicos */
+html body.contacto-pag:not(#z) .contacto__titulo, html body.contacto-pag:not(#z) .contacto__titulo .titulo__b, html body.contacto-pag:not(#z) #t-inst { font-size: calc(var(--t1) * .78) !important; }

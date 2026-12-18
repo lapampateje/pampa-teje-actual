@@ -12,7 +12,7 @@
         '<p>Tejido artesanal tradicional en telar de La Pampa</p>' +
       "</div>" +
       '<div class="pie__col pie__col--enlaces">' +
-        '<a href="contacto.html#creditos">Créditos</a> · <a href="contacto.html">Contacto</a>' +
+        '<a href="creditos.html">Créditos</a> · <a href="contacto.html">Contacto</a>' +
       "</div>" +
     "</div>";
 })();
@@ -124,7 +124,7 @@
 (function () {
   "use strict";
   var ORDEN = [["index.html", "Inicio"], ["historia.html", "Historia"], ["tejedoras.html", "Tejedoras"], ["piezas.html", "Piezas"],
-    ["proceso.html", "Proceso"], ["muestra.html", "Muestras"], ["curaduria.html", "Curaduría"], ["contacto.html", "Contacto"]];
+    ["proceso.html", "Proceso"], ["muestra.html", "Muestras"], ["curaduria.html", "Curaduría"], ["creditos.html", "Créditos"], ["contacto.html", "Contacto"]];
   var actual = (location.pathname.split("/").pop() || "index.html");
   var i = ORDEN.map(function (o) { return o[0]; }).indexOf(actual);
   var pie = document.getElementById("pie");
