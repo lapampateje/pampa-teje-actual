@@ -2683,4 +2683,12 @@ html body:not(#z) main > .ini-saber { z-index: 1 !important; }
 html body:not(#z) main > .ini-cita { z-index: 2 !important; }
 html body:not(#z) main > .ini-piezas { z-index: 3 !important; }
 /* Más contraste para facilitar la lectura: rótulos y notas en un bordó más firme */
-html body:not(#z) main, html body:not(#z) .zoom, html body:not(#z) footer { --c-gris-suave: color-mix(in srgb, var(--c-bordo) 86%, var(--c-crudo)) !important; }
+html body:not(#z) main, html body:not(#z) .zoom { --c-gris-suave: color-mix(in srgb, var(--c-bordo) 86%, var(--c-crudo)) !important; }
+html body:not(#z) footer.pie p:not(.pie__marca), html body:not(#z) footer.pie a, html body:not(#z) footer.pie span:not(.pie__marca) { color: #BDB6B0 !important; }
+html body.inicio:not(#z) .catalogo__cabecera + .filtros, html body.inicio:not(#z) .filtros { margin-top: clamp(16px, 2vw, 28px) !important; }
+/* Plantas: todas las tarjetas de una fila con el mismo alto (también al abrir una) */
+html body.inicio:not(#z) .tenido__plantas { align-items: stretch !important; }
+html body.inicio:not(#z) .planta { height: 100% !important; justify-content: flex-start !important; }
+html body.inicio:not(#z) .planta > img { width: 100% !important; aspect-ratio: 1 / 1 !important; object-fit: contain !important; flex: none !important; }
+/* Bloque claro sobre fondo claro: sin relleno abajo cuando le sigue contenido común */
+html body.inicio:not(#z) main > .capa--crudo:not(:last-child):not(:has(+ .capa)) { padding-bottom: 0 !important; }

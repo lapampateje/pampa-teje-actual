@@ -147,3 +147,33 @@
   window.addEventListener("load", arriba);
   window.addEventListener("pageshow", function (e) { if (e.persisted) arriba(); });
 })();
+
+/* Sin palabras solas en el último renglón: une las dos últimas palabras de cada texto */
+(function () {
+  /* solo en celular: en computadora los textos quedan como están */
+  if (!window.matchMedia || !window.matchMedia("(max-width: 860px)").matches) return;
+  var SEL = "main p, main li, main li > span, main dt, main dd, main h1, main h2, main h3, main h4, main summary, main blockquote, main .linea__dato, main .linea__item, main .linea__tit, main .tej__bio, main figcaption, main .creditos__gob > span, main .planta__mas > span, main .planta__nom, .ficha p, .ficha dd, .ficha h2, .ficha h3";
+  function unir(el) {
+    if (!el || el.dataset.viuda) return;
+    var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null), n, nodos = [];
+    while ((n = w.nextNode())) { if (n.nodeValue.trim()) nodos.push(n); }
+    if (!nodos.length) return;
+    var ultimo = nodos[nodos.length - 1], t = ultimo.nodeValue, m = t.match(/^([\s\S]*\S)\s+(\S+\s*)$/);
+    if (m) {
+      if (m[2].replace(/\s/g, "").length > 18) return;
+      ultimo.nodeValue = m[1] + "\u00a0" + m[2];
+    } else {
+      /* la última palabra está sola en otro elemento (por ejemplo una flecha): unirla con el texto anterior */
+      var prev = nodos[nodos.length - 2];
+      if (prev && /\s$/.test(prev.nodeValue)) prev.nodeValue = prev.nodeValue.replace(/\s+$/, "\u00a0");
+      else if (prev) { var mm = prev.nodeValue.match(/^([\s\S]*\S)\s+(\S+)$/); if (mm) prev.nodeValue = mm[1] + "\u00a0" + mm[2]; }
+    }
+    el.dataset.viuda = "1";
+  }
+  function todo() { [].forEach.call(document.querySelectorAll(SEL), unir); }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", todo); else todo();
+  window.addEventListener("load", todo);
+  if (window.MutationObserver) {
+    var t; new MutationObserver(function () { clearTimeout(t); t = setTimeout(todo, 120); }).observe(document.body, { childList: true, subtree: true });
+  }
+})();
