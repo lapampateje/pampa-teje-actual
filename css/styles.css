@@ -2564,3 +2564,123 @@ body.inicio .mu-claves { margin-top: clamp(28px,4vw,40px) !important; }
 body.inicio .mu-claves::before { content:"Claves conceptuales"; display:block; font-size:var(--over); font-weight:700; letter-spacing:.1em; text-transform:uppercase; opacity:.65; margin-bottom:10px; }
 body.inicio .mu-claves li { display:block !important; font-weight:400 !important; line-height:1.55 !important; padding:2px 0 !important; opacity:.9; }
 body.inicio .mu-claves li + li::before { content:none !important; }
+/* Línea de tiempo en celular: el alto sigue a la tarjeta activa */
+@media (max-width: 860px) { body.inicio .linea { overflow-y: hidden !important; transition: height 350ms ease; box-sizing: border-box; } }
+/* Tejedoras: la bajada y el texto que sigue se leen como un solo bloque */
+body.inicio .tej-cab { padding-bottom: 0 !important; }
+body.inicio main > .tej-cab + .tej-oficio { margin-top: 18px !important; padding-top: 0 !important; }
+
+/* ================================================================
+   Sistema de espacios único (celular y computadora)
+   --esp-sec: entre secciones · --esp-capa: relleno de bloques de color
+   ================================================================ */
+:root { --esp-sec: clamp(40px, 4vw, 64px); --esp-capa: clamp(44px, 4.5vw, 72px); }
+html body.inicio main:not(#z) > *:not(:first-child) { margin-top: var(--esp-sec) !important; }
+html body.inicio main:not(#z) > *:not(:last-child) { padding-bottom: 0 !important; }
+html body.inicio main:not(#z) > .capa, html body.inicio main:not(#z) > .proc-carac { padding-top: var(--esp-capa) !important; padding-bottom: var(--esp-capa) !important; }
+html body.inicio main:not(#z) > .mu-sede2--clp { padding-top: 0 !important; }
+html body.inicio:not(#z) .proc-cab { padding-bottom: 0 !important; }
+html body.inicio main:not(#z) > .tej-premiadas { padding-bottom: var(--esp-capa) !important; }
+html body.inicio:not(#z) .anexo { margin-top: var(--esp-sec) !important; padding-top: var(--esp-sec) !important; }
+html body.inicio main:not(#z) > .tej-cab + .tej-oficio { margin-top: 18px !important; }
+html body.inicio:not(#z) .proc-color .tenido { margin-top: 0 !important; }
+html body.inicio:not(#z) .proc-carac .carac__carrusel { margin-bottom: 0 !important; padding-bottom: 0 !important; }
+/* Línea de tiempo: tarjetas con su alto natural, el carrusel se ajusta a las que están a la vista */
+html body.inicio:not(#z) .linea { align-items: flex-start !important; overflow-y: hidden !important; transition: height 350ms ease; box-sizing: border-box; }
+html body.inicio main:not(#z) > .proc-carac + .capa--crudo { margin-top: 0 !important; }
+html body.inicio main:not(#z) > article.historia { padding-top: 0 !important; }
+/* Párrafos: corte de línea normal (líneas parejas, sin huecos a la derecha) */
+html body.inicio:not(#z) main p, html body.inicio:not(#z) main li, html body.inicio:not(#z) main dd, html body.inicio:not(#z) .tej__bio, html body.inicio:not(#z) .linea__dato { text-wrap: wrap !important; }
+html body.inicio:not(#z) .seguir-leyendo { margin-top: 16px !important; }
+html body.inicio main:not(#z) > :not(.capa):not(.proc-carac) + .capa--crudo { padding-top: 0 !important; }
+
+/* ================================================================
+   Coherencia tipográfica: un solo estilo por función
+   ================================================================ */
+/* Rótulos en mayúscula (mismo peso, espaciado y color en todo el sitio) */
+html body.inicio:not(#z) .tej__loc, html body.inicio:not(#z) .tej__sub, html body.inicio:not(#z) .anexo__etq,
+html body.inicio:not(#z) .etapas__n, html body.inicio:not(#z) .pista-t, html body.inicio:not(#z) .tenido__sub,
+html body.inicio:not(#z) .cap-num, html body.inicio:not(#z) .mu-ir, html body.inicio:not(#z) .curador__rol {
+  font-size: var(--over) !important; font-weight: 700 !important; letter-spacing: .1em !important; line-height: 1.35 !important;
+}
+html body.inicio:not(#z) .tej__loc, html body.inicio:not(#z) .tej__sub, html body.inicio:not(#z) .anexo__etq,
+html body.inicio:not(#z) .tenido__sub, html body.inicio:not(#z) .curador__rol, html body.inicio:not(#z) .cap-num:not(.cap-num--claro) { color: var(--c-gris-suave) !important; }
+/* Títulos de sección (nivel 1 dentro de la página) */
+html body.inicio:not(#z) .tej-premiadas > .titulo, html body.inicio:not(#z) .tenido__tit {
+  font-size: var(--t1) !important; letter-spacing: -.016em !important; line-height: 1.05 !important;
+}
+/* Subtítulos grandes (nivel 2) */
+html body.inicio:not(#z) .anexo__titulo, html body.inicio:not(#z) .curador__nombre, html body.inicio:not(#z) .oficio__dato,
+html body.inicio:not(#z).contacto-pag main h2 { letter-spacing: -.008em !important; line-height: 1.15 !important; }
+/* Títulos de tarjeta (nivel 3): mismo peso */
+html body.inicio:not(#z) .linea__tit, html body.inicio:not(#z) .proc-video strong, html body.inicio:not(#z) .mu-video__txt { font-weight: 600 !important; line-height: 1.3 !important; }
+/* Texto corrido: mismo interlineado */
+html body.inicio:not(#z) .curador p, html body.inicio:not(#z) .planta__mas > span, html body.inicio:not(#z) .cur-curadores p { line-height: 1.6 !important; }
+html body.inicio:not(#z) .cur-texto__cuerpo p { line-height: 1.5 !important; }
+/* Óvalos y filtros: mismo peso */
+html body.inicio:not(#z) .chip, html body.inicio:not(#z) .fila__ver, html body.inicio:not(#z) .tej-indice a { font-weight: 500 !important; }
+/* Enlaces "Ver en YouTube": mismo tamaño */
+html body.inicio:not(#z) .proc-video small, html body.inicio:not(#z) .mu-video2 small, html body.inicio:not(#z) main small { font-size: var(--small) !important; line-height: 1.4 !important; }
+html body.inicio:not(#z) .mu-sede2__info .titulo { letter-spacing: -.008em !important; line-height: 1.15 !important; }
+html body.inicio:not(#z) main p.curador__rol { line-height: 1.35 !important; }
+html body.inicio:not(#z) main > .tej-premiadas { margin-left: 0 !important; margin-right: 0 !important; max-width: none !important; width: 100% !important; box-sizing: border-box !important; padding-left: max(var(--margen), calc((100% - var(--col)) / 2)) !important; padding-right: max(var(--margen), calc((100% - var(--col)) / 2)) !important; }
+/* Bloques de color: el contenido arranca en la misma línea que el resto de la página */
+html body.inicio:not(#z) main > .capa { padding-left: max(var(--margen), calc((100% - var(--col)) / 2)) !important; padding-right: max(var(--margen), calc((100% - var(--col)) / 2)) !important; }
+/* Otras tejedoras premiadas: tarjetas al ancho de la columna */
+html body.inicio:not(#z) .premiadas { max-width: none !important; width: 100% !important; display: grid !important; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)) !important; gap: 14px !important; }
+html body.inicio:not(#z) .premiadas > .premiada { width: auto !important; max-width: none !important; margin: 0 !important; }
+/* Contacto: del título al primer bloque, la misma distancia que en las demás páginas */
+html body.inicio:not(#z) .contacto__titulo { margin-bottom: 0 !important; }
+html body.inicio:not(#z) .contacto__titulo + * { margin-top: calc(.45 * var(--t1) - var(--gap-block)) !important; }
+html body.inicio:not(#z) .historia__titulo { margin-bottom: 0 !important; }
+html body.inicio:not(#z) .historia__titulo + * { margin-top: calc(.45 * var(--t1) - var(--gap-block)) !important; }
+/* Contacto: créditos en una sola columna (uno debajo del otro), también en computadora */
+html body.inicio:not(#z) .creditos, html body.inicio:not(#z) .creditos__grupos { display: grid !important; grid-template-columns: minmax(0, 1fr) !important; column-gap: 0 !important; }
+html body.inicio:not(#z) .creditos__grupo { padding-left: 0 !important; padding-right: 0 !important; margin-left: 0 !important; border-left: 0 !important; }
+html body.inicio:not(#z) .creditos__grupos { row-gap: var(--esp-sec) !important; margin-top: var(--esp-sec) !important; }
+html body.inicio:not(#z) .creditos__grupo > h3 { margin-top: 0 !important; }
+html body.inicio:not(#z) .creditos__grupo > :last-child { margin-bottom: 0 !important; padding-bottom: 0 !important; }
+/* Instituciones: una debajo de la otra en todas las pantallas */
+html body.inicio:not(#z) .sedes { display: grid !important; grid-template-columns: minmax(0, 1fr) !important; row-gap: var(--esp-sec) !important; column-gap: 0 !important; max-width: 760px; }
+html body.inicio:not(#z) .sede { padding: 0 !important; border: 0 !important; }
+html body.inicio:not(#z) .sede p, html body.inicio:not(#z) .sede .sede__nota { max-width: none !important; }
+/* Arranque de página: el título empieza a la misma altura en todas las páginas, más cerca del menú */
+:root { --top: clamp(120px, 10.5vw, 152px) !important; }
+html body.inicio:not(#z) main > :first-child, html body.inicio:not(#z) .contacto > .contacto__texto { margin-top: 0 !important; }
+html body.inicio:not(#z) .contacto__bloque > h2 + dl, html body.inicio:not(#z) .contacto__bloque > h2 + .sedes { margin-top: 0 !important; }
+/* Contacto: "Créditos" e "Instituciones" son secciones, mismo tamaño que el título "Contacto" */
+html body.inicio:not(#z) #t-creditos, html body.inicio:not(#z) #t-inst { font-size: var(--t1) !important; letter-spacing: -.016em !important; line-height: 1.05 !important; margin-bottom: calc(.45 * var(--t1)) !important; }
+html body.inicio:not(#z) #t-creditos + * , html body.inicio:not(#z) #t-inst + * { margin-top: 0 !important; }
+html body.inicio:not(#z) .pista-t { white-space: nowrap !important; letter-spacing: .06em !important; }
+/* Inicio: "Sobre el proyecto" sin aire extra debajo de la portada */
+html body:not(#z) main > .ini-pres { padding-top: 0 !important; margin-top: var(--esp-sec) !important; }
+
+/* ================================================================
+   Sin líneas bordó: los bloques se separan con tarjetas suaves con sombra
+   ================================================================ */
+html body:not(#z) .ini-ver { border-bottom: 0 !important; }
+html body.inicio:not(#z) .tenido__pasos li > span { border-top: 0 !important; padding-top: 0 !important; }
+html body.inicio:not(#z) .curador,
+html body.inicio:not(#z) .mu-busca__lista > li {
+  border-top: 0 !important; background: #FAF6F0 !important; border-radius: 18px !important;
+  box-shadow: 0 1px 2px rgba(93,19,40,.05), 0 8px 24px rgba(93,19,40,.07) !important;
+}
+html body.inicio:not(#z) .curador { padding: clamp(22px, 2.6vw, 34px) !important; }
+html body.inicio:not(#z) .mu-busca__lista > li { padding: 18px 20px !important; }
+html body.inicio:not(#z) .mu-busca__lista { gap: 12px !important; }
+/* Índice de tejedoras: que se lean como botones */
+html body.inicio:not(#z) #tej-indice a { cursor: pointer; display: inline-flex !important; align-items: center; gap: .45em; box-shadow: 0 1px 2px rgba(93,19,40,.06), 0 3px 10px rgba(93,19,40,.06); transition: background-color 200ms ease, color 200ms ease, box-shadow 200ms ease, transform 150ms ease !important; -webkit-tap-highlight-color: transparent; }
+html body.inicio:not(#z) #tej-indice a::after { content: "↓"; font-size: .9em; opacity: .45; transition: opacity 200ms ease, transform 200ms ease; }
+html body.inicio:not(#z) #tej-indice a:hover, html body.inicio:not(#z) #tej-indice a:focus-visible, html body.inicio:not(#z) #tej-indice a.is-sel { background: var(--c-bordo) !important; color: var(--c-crudo) !important; box-shadow: 0 4px 14px rgba(93,19,40,.22); }
+html body.inicio:not(#z) #tej-indice a:hover::after, html body.inicio:not(#z) #tej-indice a.is-sel::after { opacity: .9; transform: translateY(2px); }
+html body.inicio:not(#z) #tej-indice a:active { transform: scale(.96); background: var(--c-bordo) !important; color: var(--c-crudo) !important; }
+/* Inicio: "Ver el catálogo" es lo último; deja lugar para la curva del pie */
+html body:not(#z) main > .ini-piezas:last-child { padding-bottom: calc(var(--esp-capa) + var(--capa)) !important; }
+/* Bloques de color seguidos: se encastran con la curva, sin franja clara entre ellos */
+html body:not(#z) main > .capa + .capa { margin-top: calc(-1 * var(--capa)) !important; }
+html body:not(#z) main > .capa:has(+ .capa) { padding-bottom: calc(var(--esp-capa) + var(--capa)) !important; }
+html body:not(#z) main > .ini-saber { z-index: 1 !important; }
+html body:not(#z) main > .ini-cita { z-index: 2 !important; }
+html body:not(#z) main > .ini-piezas { z-index: 3 !important; }
+/* Más contraste para facilitar la lectura: rótulos y notas en un bordó más firme */
+html body:not(#z) main, html body:not(#z) .zoom, html body:not(#z) footer { --c-gris-suave: color-mix(in srgb, var(--c-bordo) 86%, var(--c-crudo)) !important; }

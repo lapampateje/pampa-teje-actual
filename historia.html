@@ -155,7 +155,15 @@
         prog.style.width = (hitos.length > 1 ? i / (hitos.length - 1) * 100 : 100) + "%";
         cuenta.textContent = (i + 1) + " / " + hitos.length;
         prev.disabled = i === 0; next.disabled = i === hitos.length - 1;
+        ajustarAlto();
       }
+      /* En celular, el carrusel toma el alto de la tarjeta activa (sin espacio vacío) */
+      function ajustarAlto() {
+        var cs = getComputedStyle(lista), cel = matchMedia("(max-width: 860px)").matches, alto = 0;
+        for (var k = (cel ? actual : actual - 1); k <= (cel ? actual : actual + 1); k++) { if (hitos[k]) alto = Math.max(alto, hitos[k].offsetHeight); }
+        lista.style.height = (alto + parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom)) + "px";
+      }
+      window.addEventListener("resize", ajustarAlto);
       function ir(i) {
         i = Math.max(0, Math.min(hitos.length - 1, i));
         var h = hitos[i];

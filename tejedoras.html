@@ -114,5 +114,13 @@
       c.addEventListener("click", function () { c.classList.toggle("is-abierta"); });
     });
   </script>
+  <script>
+    /* Índice: el nombre elegido queda marcado en bordó */
+    document.addEventListener("click", function (e) {
+      var a = e.target.closest && e.target.closest("#tej-indice a"); if (!a) return;
+      [].forEach.call(document.querySelectorAll("#tej-indice a.is-sel"), function (x) { x.classList.remove("is-sel"); });
+      a.classList.add("is-sel");
+    });
+  </script>
 </body>
 </html>
